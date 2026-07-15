@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR1d0094/v1
 canonical_location: https://kanripo.org/bkk/KR1d0094/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:80d2d927b8deb12efb4a2db45a88623d21d8eb0caa5df4e1fce34edd8ec300b3
 metadata:
   title: 通疑一卷
   identifiers:
@@ -36,4 +36,4 @@ table_of_contents:
   label: 通疑
   type: section
   level: 1
-hash: sha256:4945cd888c706f30ba796a0c7be3df00465ddcbebcc35886733954870239c53e
+hash: sha256:3bac51c5165d78744bfcb0d9b7eb0321c6323f1b0c4d6a9364a77cda9ec7be0d
